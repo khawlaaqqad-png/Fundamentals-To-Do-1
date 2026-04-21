@@ -1,0 +1,143 @@
+//Set myNumber to 42. Set myName to your name. Now swap myNumber into myName & vice versa.
+var myNumber = 42;
+var myName = "سارة";
+var num = myNumber;
+myNumber = myName;
+myName = num;
+console.log(myNumber);  
+console.log(myName);   
+
+//Print integers from -52 to 1066 using a FOR loop.
+for (i=-52 ; i<=1066 ; i++){
+    console.log(i);
+}
+
+//Create beCheerful(). Within it, console.log string "good morning!" Call it 98 times.
+function beCheerful(){
+    console.log("Good Morning")
+}
+for (var a = 0 ; a < 98 ; a++){ // ما كتبت = لانو رح يطبع 99 ببلش من 0
+    beCheerful();
+}
+
+//Using FOR, print multiples of 3 from -300 to 0. Skip -3 and -6.
+for (var s = 3 ; s >= -300 ; s--){
+    if (s % 3 ==0 && s !== -3 && s !== -6)
+        console.log(s);
+}
+
+//Print integers from 2000 to 5280, using a WHILE.
+var x = 2000;
+while (x <= 5280){
+    console.log(x);
+    x++;
+}
+
+//You Say It’s Your Birthday If 2 given numbers represent your birth month and day in either order, 
+//log "How did you know?", else log "Just another day...."
+var day = 22;
+var month = 1;
+var myBirthDay = 22;  
+var myBirthMonth = 1;
+if ((myBirthDay == day && myBirthMonth == month )|| (day == myBirthMonth && month == myBirthDay)) {
+console.log ("How did you know?");}
+else {
+    console.log ("Just another day....");
+}
+
+//Leap Year Write a function that determines whether a given year is a leap year. If a year is divisible by four,
+//  it is a leap year, unless it is divisible by 100. However, if it is divisible by 400, then it is.
+function isLeapYear(year){
+    if (year % 400 ==0){
+        return true;
+}
+else if (year % 100 == 0){
+    return false;
+}
+else if (year % 4 == 0){
+    return true;
+}
+else {
+    return false;
+}
+}
+console.log(isLeapYear(2060));  
+
+//Print and Count Print all integer multiples of 5, from 512 to 4096. Afterward, also log how many there were.
+j = 0;
+var count = 0;
+for (j = 512 ; j < 4096 ; j++){
+    if (j % 5 ==0 ){
+        console.log (j);
+    count = count + 1;}
+    }
+    console.log (count);
+
+    //Multiples of Six Print multiples of 6 up to 60,000, using a WHILE.
+var l = 6;
+while (l <= 60000){
+    console.log(l);
+    l = l + 6;
+}
+
+//Counting, the Dojo Way Print integers 1 to 100. If divisible by 5, print "Coding" instead. If by 10, also print " Dojo".
+var p = 1;
+for (p = 1 ; p<=100 ; p++){
+    if  (p % 10 ==0){
+        console.log ("Coding Dojo");
+    }
+    else if (p % 5 ==0){
+        console.log ("Coding");
+    }
+    else {
+        console.log (p);
+    }
+}
+
+//What Do You Know? Your function will be given an input parameter incoming. Please console.log this value.
+function yourNames (khawla){
+    console.log(khawla);
+}
+yourNames("ahmad");
+
+//Add odd integers from -300,000 to 300,000, and console.log the final sum. Is there a shortcut?
+var sum = 0;
+for (i = -299999 ; i <= 299999 ; i+=2){
+    sum = sum + i;
+}
+console.log(sum);
+
+//Log positive numbers starting at 2016, counting down by fours (exclude 0), without a FOR loop.
+var w = 2016;
+while (w > 0){
+    console.log(w);
+    w = w - 4;
+}
+
+//Based on earlier “Countdown by Fours”, given lowNum, highNum,
+//mult, print multiples of mult from highNum down to lowNum,
+//using a FOR. For (2,9,3), print 9 6 3 (on successive lines).
+var lowNum = 2;
+var highNum = 9;
+var mult = 3 ;
+for ( var i = highNum ; i >= lowNum ; i--){
+if ( i % mult ==0){
+console.log(i);
+}
+}
+
+// Given 4 parameters(param1,param2,param3,param4), print the multiples of param1,
+//starting at param2 and extending to param3. One exception: if a multiple is equal to param4,
+//then skip (don’t print) it. Do this using a WHILE.Given (3,5,17,9), print 6,12,15 
+//(which are all of the multiples of 3 between 5 and 17, and excluding the value 9).
+var param1 = 3;
+var param2 = 5;
+var param3 = 17;
+var param4 = 9;
+var p = param2;
+while (p <= param3){
+    if (p % param1 == 0 && p != param4) {
+        console.log(p);
+    }
+    p++
+}
